@@ -1,0 +1,15 @@
+prompt-frameworks/
+├── README.md
+├── frameworks/
+│   ├── COSTAR.md
+│   ├── RACE.md
+│   ├── RISE.md
+│   ├── CLEAR.md
+│   ├── ROSES.md
+│   └── CREATE.md
+├── communication/
+│   ├── AIDA.md
+│   ├── SCQA.md
+│   └── OREO-PEEL.md
+└── examples/
+    └── before-and-after.md
