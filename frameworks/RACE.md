@@ -31,3 +31,7 @@ Quick, everyday prompts that need clear structure without a lot of setup. It wor
 - Some teams use "Example" instead of "Expectation" for the final letter. Pick one version and use it consistently across the team.
 - RACE is lighter than COSTAR. Use COSTAR when you need more control over style and audience.
 - Keep the Action to one task. Split big requests into multiple prompts.
+
+---
+
+[← Back to Frameworks guide](README.md) · [Main README](https://github.com/EliGOLDoner/prompt-frameworks/blob/main/communication/README.md)
