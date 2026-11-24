@@ -39,3 +39,7 @@ Creative and content-heavy tasks, such as writing articles, emails, scripts, or 
 - CREATE has more than one version. Another common one is Character, Request, Examples, Adjustments, Type of Output, Extras. This file uses that version. Some teams use different wording, so pick one and use it consistently across the team.
 - Use CREATE instead of RACE or RISE when you want to supply examples and fine-tune the style.
 - Save strong CREATE prompts in the `examples/` folder for reuse.
+
+---
+
+[← Back to Frameworks guide](README.md) · [Main README](https://github.com/EliGOLDoner/prompt-frameworks/blob/main/communication/README.md)
