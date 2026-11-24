@@ -34,3 +34,7 @@ Example: "Step 1: Greet the customer by name and acknowledge the issue."
 ## Notes
 - The most detailed of the short frameworks, so use it for complex deliverables.
 - Task and Request can feel similar. Think of Task as the big picture and Request as the exact output.
+
+---
+
+[← Back to Frameworks guide](README.md) · [Main README](https://github.com/EliGOLDoner/prompt-frameworks/blob/main/communication/README.md)
