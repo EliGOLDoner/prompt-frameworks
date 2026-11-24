@@ -31,4 +31,6 @@ Expectation: Five bullet points covering decisions, owners and deadlines.
 
 ---
 
-[← Back to Frameworks guide](README.md) · [Main README](../README.md) communication/README.md
+[← Back to Frameworks guide](README.md) · [Main README](../README.md) [Main README](https://github.com/EliGOLDoner/prompt-frameworks/blob/main/communication/README.md)
+
+communication/README.md
