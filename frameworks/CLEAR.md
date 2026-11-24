@@ -38,4 +38,4 @@ Refining prompts through iteration. It works well for teams that want to improve
 
 ---
 
-[← Back to Frameworks guide](README.md) · [Main README](../README.md)
+[← Back to Frameworks guide](README.md) · [Main README](https://github.com/EliGOLDoner/prompt-frameworks/blob/main/communication/README.md)
