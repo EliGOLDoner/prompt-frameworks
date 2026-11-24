@@ -27,9 +27,10 @@ Structured frameworks for writing and speaking clearly. Use them to organize ema
 
 ## Related
 
-- Prompt frameworks: see the `frameworks/` folder.
-- Worked examples: see the `examples/` folder.
+- Prompt frameworks and the self-serve guide: see [`frameworks/README.md`](../frameworks/README.md).
+- Worked examples by role: see [`examples/README.md`](../examples/README.md).
 
 ## Changelog
 
 - Initial version: added the overview and the planned framework list.
+- Added links to the frameworks guide and the examples index.
