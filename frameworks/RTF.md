@@ -28,3 +28,7 @@ Present the result as a short email under 120 words.
 ## Notes
 - Best starting point for beginners.
 - Add a Context line if the AI needs background to do the task well.
+
+---
+
+[← Back to Frameworks guide](README.md) · [Main README](https://github.com/EliGOLDoner/prompt-frameworks/blob/main/communication/README.md)
