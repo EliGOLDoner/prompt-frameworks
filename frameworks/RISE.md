@@ -38,3 +38,7 @@ Tasks that follow a process, such as analyzing a document, transforming data, re
 - Some teams define RISE as Role, Instructions, Steps, End goal. Pick one version and use it consistently across the team.
 - RISE is the best fit when the order of the work matters. Use RACE when you just need a quick, simple prompt.
 - Keep each step short and specific. Vague steps lead to vague results.
+
+---
+
+[← Back to Frameworks guide](README.md) · [Main README](https://github.com/EliGOLDoner/prompt-frameworks/blob/main/communication/README.md)
