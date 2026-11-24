@@ -35,3 +35,7 @@ Refining prompts through iteration. It works well for teams that want to improve
 - CLEAR has several versions. Another common one is Context, Length, Examples, Audience, Role. This version uses Concise, Logical, Explicit, Adaptive, Reflective. Pick one and use it consistently across the team.
 - The Adaptive and Reflective steps happen after the first response. Record what you learn in the `examples/` folder.
 - Use CLEAR when you expect to iterate. Use RACE or RISE when you want a one-shot structure.
+
+---
+
+[← Back to Frameworks guide](README.md) · [Main README](../README.md)
