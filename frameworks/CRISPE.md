@@ -34,3 +34,7 @@ Experiment: Give me five different taglines, each with a different angle.
 ## Notes
 - The Experiment step is what sets CRISPE apart, so use it to compare options.
 - Ask the AI to explain the angle of each version to speed up your choice.
+
+---
+
+[← Back to Frameworks guide](README.md) · [Main README](https://github.com/EliGOLDoner/prompt-frameworks/blob/main/communication/README.md)
