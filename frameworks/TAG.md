@@ -28,3 +28,7 @@ Goal: Increase the number of customers who complete setup in their first week.
 ## Notes
 - The Goal keeps the AI focused on the outcome, not just the activity.
 - Works well for editing and improvement requests.
+
+---
+
+[← Back to Frameworks guide](README.md) · [Main README](https://github.com/EliGOLDoner/prompt-frameworks/blob/main/communication/README.md)
