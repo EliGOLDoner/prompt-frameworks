@@ -34,5 +34,4 @@ Example: "Good news: you can now book meetings in two clicks. Here is how it wor
 
 ---
 
-[← Back to Frameworks guide](README.md) · [Main README](../README.md)
-
+[← Back to Frameworks guide](README.md) · [Main README](https://github.com/EliGOLDoner/prompt-frameworks/blob/main/communication/README.md)
