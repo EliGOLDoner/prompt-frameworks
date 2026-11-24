@@ -35,3 +35,7 @@ Problem-solving and planning tasks, such as drafting a project plan, solving a b
 - ROSES has more than one version. Another common one is Role, Objective, Scenario, Expected Solution, Steps. This version uses Role, Objective, Scenario, Solution, Steps. Pick one and use it consistently across the team.
 - ROSES is close to RACE and RISE. Use ROSES when the Scenario and the Steps matter most.
 - Save strong ROSES prompts in the `examples/` folder for reuse.
+
+---
+
+[← Back to Frameworks guide](README.md) · [Main README](https://github.com/EliGOLDoner/prompt-frameworks/blob/main/communication/README.md)
